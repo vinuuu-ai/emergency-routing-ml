@@ -1,0 +1,11 @@
+Time_of_Day,Day_Type,Road_Type,Historical_Traffic,Traffic_Level
+Morning,Weekday,City,High,High
+Morning,Weekend,City,Medium,Medium
+Afternoon,Weekday,Highway,Medium,Medium
+Evening,Weekday,City,High,High
+Night,Weekend,Highway,Low,Low
+Night,Weekday,City,Medium,Medium
+Afternoon,Weekend,Highway,Low,Low
+Evening,Weekend,City,Medium,Medium
+Morning,Weekday,Highway,Medium,Medium
+Night,Weekend,City,Low,Low
